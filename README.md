@@ -42,19 +42,11 @@ Teks
 • Watermark di tengah atas: yt CINDAY OFFICIAL 
 
 NARASI
-HOOK :Meet the boss of this street. Four paws. Zero patience. One rule: NO DOGS!
+HOOK :Imagine sharing your food once, then suddenly becoming this monkey's personal chef!"
+ISI. :This guy thought he was just having a peaceful snack break… until an unexpected visitor showed up!
 
-ISI. :Here comes a tiny pup dressed in pink. So cute! The cat disagrees. ATTACK!
+At first, he was kind enough to share his food with this little monkey. But apparently, one bite wasn't enough!
 
-Now everybody's jumping. One cat, and the whole sidewalk is in a panic.
+The monkey kept coming back for more, and suddenly, this guy realized he wasn't having lunch anymore… he was running a free restaurant!
 
-Oh look, a big German Shepherd. Surely the cat will back off... NOPE! Size means nothing to this tiny gangster.
-
-Grown men step in. "Shoo! Shoo!" The cat says, "Wait your turn!"
-
-Night shift? Still working. No days off for Security Chief Meow.
-
-Dogs, you've been warned. Find another street!
-
-
-(pakai stiker anjing di larang lewat Dann kucing yang garis kuning,lalu latar belakangnya grid kertas)
+Bro, should've charged him! 😂
