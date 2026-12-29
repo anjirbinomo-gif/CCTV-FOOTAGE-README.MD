@@ -42,7 +42,7 @@ Teks
 • Watermark di tengah atas: yt CINDAY OFFICIAL 
 
 NARASI
-HOOK :Imagine sharing your food once, then suddenly becoming this monkey's personal chef!"
+
 ISI. :This guy thought he was just having a peaceful snack break… until an unexpected visitor showed up!
 
 At first, he was kind enough to share his food with this little monkey. But apparently, one bite wasn't enough!
